@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header {
+  background: rgb(143, 84, 84);
+  padding: 15px 0;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.header .inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1526378721669-0f6d5b2c1c23?auto=format&fit=crop&w=1770&q=80')
+    center/cover;
+  color: rgb(77, 207, 170);
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  max-width: 600px;
+}
+
+.hero p {
+  max-width: 450px;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+.search-box {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 4px;
+  border: none;
+}
+
+.search-box button {
+  padding: 12px 20px;
+  background: black;
+  color: rgb(245, 235, 235);
+  border: none;
+  cursor: pointer;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.card .image {
+  height: 150px;
+  background: #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trusted-box {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.company {
+  padding: 15px 25px;
+  background: rgb(232, 227, 227);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  border-radius: 4px;
+}
